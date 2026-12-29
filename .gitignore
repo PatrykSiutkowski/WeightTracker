@@ -31,5 +31,6 @@ bin/
 
 ### Database ###
 /src/database/*
-.idea/
+.idea/*
 /src/*/*.class
+WeightTracker.iml
