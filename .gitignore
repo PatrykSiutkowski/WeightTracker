@@ -31,3 +31,5 @@ bin/
 
 ### Database ###
 /src/database/*
+.idea/
+/src/*/*.class
