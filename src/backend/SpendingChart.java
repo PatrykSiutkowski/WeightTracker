@@ -51,7 +51,6 @@ public class SpendingChart extends JPanel {
         int dayCol    = column("day");
         int amountCol = column("weight");
         int currencyCol = column("unit");
-        String notesCol = String.valueOf(column("notes"));
 
         TreeSet<String> found = new TreeSet<>(); // Rebuild the currency list from the data, keeping the current choice
         if (currencyCol >= 0) {
